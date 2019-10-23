@@ -7,7 +7,7 @@ There are a couple of config options available. I've listed them here:
 | `zbd_breakopendoors`          | `boolean`      | `false` | This boolean determines whether or not to break open doors.
 | `zbd_delay`                   | `float`        | `2.0`   | This number determines how many seconds it takes for a door to break.
 | `zbd_disable`                 | `boolean`      | `false` | This boolean decides whether to load the plugin.
-| `zbd_doors_disallow`          | `List<string>` | Empty   | This array contains the rooms which should not be allowed to be broken. **VERY IMPORTANT: CHECK BELOW FOR DOOR NAMES**
+| `zbd_doors_disallow`          | `List<string>` | Empty   | This array contains the rooms which should not be allowed to be broken. Put the names of the doors you don't want destroyed here separated by comma's. **VERY IMPORTANT: CHECK BELOW FOR DOOR NAMES**
 | `zbd_broadcast_countdown`     | `boolean`      | `true`  | This boolean determines whether to show a countdown for when the door breaks on the players' screens.
 | `zbd_broadcast_zombiesneeded` | `boolean`      | `true`  | This boolean determines whether to show how many zombies extra are needed near the door. 
 
