@@ -1,10 +1,8 @@
 # Sidebar
 * [Home][home]
-* [Config guide][config]
-* [Door names][doors]
+* [Config usage][config]
 * [Notes][notes]
 
 [home]: https://github.com/djakkalap/ZombiesBreakDoors/wiki
-[config]: https://github.com/djakkalap/ZombiesBreakDoors/wiki
-[doors]: https://github.com/djakkalap/ZombiesBreakDoors/wiki
-[notes]: https://github.com/djakkalap/ZombiesBreakDoors/wiki
+[config]: https://github.com/djakkalap/ZombiesBreakDoors/wiki/Config-usage
+[notes]: https://github.com/djakkalap/ZombiesBreakDoors/wiki/Notes
