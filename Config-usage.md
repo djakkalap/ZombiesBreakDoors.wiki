@@ -1,4 +1,3 @@
-# Config usage
 There are a couple of config options available. I've listed them here:
 
 | Config key                    | Type           | Default | Description |
