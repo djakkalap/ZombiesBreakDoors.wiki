@@ -10,6 +10,7 @@ There are a couple of config options available. I've listed them here:
 | `zbd_doors_disallow`          | `List<string>` | Empty   | This array contains the rooms which should not be allowed to be broken. Put the names of the doors you don't want destroyed here separated by comma's. **VERY IMPORTANT: CHECK BELOW FOR DOOR NAMES**
 | `zbd_broadcast_countdown`     | `boolean`      | `true`  | This boolean determines whether to show a countdown for when the door breaks on the players' screens.
 | `zbd_broadcast_zombiesneeded` | `boolean`      | `true`  | This boolean determines whether to show how many zombies extra are needed near the door. 
+| `zbd_broadcast_cannotopen` | `boolean` | `true` | This boolean determines whether to show if a door cannot be broken.
 
 ## Door names
 Maybe I'm just bad at searching, but I simply could not find a nice list of door names from the game. So I listed them myself and now you can find them here:
