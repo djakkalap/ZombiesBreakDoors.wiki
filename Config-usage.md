@@ -1,7 +1,7 @@
 There are a couple of config options available. I've listed them here:
 
 | Config key                    | Type           | Default | Description |
-|-------------------------------|:--------------:|---------|-------------|
+|-------------------------------|:--------------:|--------:|-------------|
 | `zbd_zombies_threshold`       | `int`          | `3`     | This number determines how many zombies need to be near a door for it to break.
 | `zbd_zombies_range`           | `float`        | `2.5`   | This number determines how far the zombies need to be in range for them to be considered 'near the door'.
 | `zbd_breakopendoors`          | `boolean`      | `false` | This boolean determines whether or not to break open doors.
